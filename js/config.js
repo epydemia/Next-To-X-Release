@@ -12,6 +12,7 @@ export const FONTI = {
   free_to_x: { label: 'Free To X',       classe: 'ftx' },
   a22:       { label: 'A22 Brennero',    classe: 'a22' },
   test:      { label: 'Test',            classe: 'test' },
+  manuale:   { label: 'Aggiunta a mano', classe: 'manuale' },
   ionity:    { label: 'IONITY',          classe: 'ionity' },
   osm:       { label: 'Altri operatori', classe: 'osm' },
 };
